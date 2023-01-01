@@ -27,6 +27,13 @@
 ![IMG_20230101_155247.jpg](https://user-images.githubusercontent.com/119885036/210167474-a007a3ac-2240-4e36-b4c8-7dfbf2487498.jpg)
 
 
+# 3.3 Morphological chart
+
+# 3.4 Concept Generation
+
+# 3.4.1 Concept 1
+
+
 
 
 
