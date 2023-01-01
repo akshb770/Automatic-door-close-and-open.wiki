@@ -33,7 +33,8 @@
 
 # 3.4.1 Concept 1
 
-
+![IMG_20221225_085412.jpg](https://user-images.githubusercontent.com/119885036/210167899-db619157-2f36-4e3e-8520-ff53ed70f3d5.jpg)|
+ 
 
 
 
