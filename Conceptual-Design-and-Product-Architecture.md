@@ -35,6 +35,9 @@
 
 ![IMG_20221225_085412.jpg](https://user-images.githubusercontent.com/119885036/210167899-db619157-2f36-4e3e-8520-ff53ed70f3d5.jpg)|
  
+In the above We are making an automatic door open and close system.Here we are using the servo motor which is connected to the door were it helps to open door and close automatically .We are using IR sensor which is used as motion sensor which gives indication to open and close door, and we are also using aurdino which is use to upload coding to the physical board and IR sensor and servo motor both are connected to the aurdino board.aurdino board is connected to bread board.
 
+# Concept 2
+![WhatsApp Image 2023-01-01 at 15 07 16](https://user-images.githubusercontent.com/119885036/210267698-eda3e561-e1f6-4d55-8d11-b273d2e079e5.jpg)
 
 
