@@ -103,7 +103,7 @@ T
 |4,|it has to adjust the light frequency based on the required condition|
 
 
-### Problem Definition Version 1.3 :- ###
+# Problem Definition Version 1.3 :- ###
 >_the automatic lighting system can used at parking lot and storage houses and it should consists of the sensors, and light should on when door is opened  and automatically get off when door is closed, it should be user friendly, it should be under budget ie.. 3000INR , it should fit under a less area, it has to adjust the light frequency by its self, it should work both day and night time,the power of the bulb must be set on the requirement_
 
 
