@@ -105,3 +105,8 @@ T
 
 ### Problem Definition Version 1.3 :- ###
 >_the automatic lighting system can used at parking lot and storage houses and it should consists of the sensors, and light should on when door is opened  and automatically get off when door is closed, it should be user friendly, it should be under budget ie.. 3000INR , it should fit under a less area, it has to adjust the light frequency by its self, it should work both day and night time,the power of the bulb must be set on the requirement_
+
+
+# Problem Definition
+ 
+  The automatic door open and close system must be user friendly the door has to open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside ,it should be include IR sensor of range 20m and must be under 3500 INR and completed by 4 months and it should work both day and night without any interruption range of the IR sensor or motion sensor has to adjusted based on the area requirements`
