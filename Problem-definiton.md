@@ -91,4 +91,12 @@ Step 1: Prepare a list of design objectives.
 
 
 ### Problem Definition Version 1.3:-
->- The automaic door open and close system must be user friendly the door has to open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside, it should include IR sensor of range 20m and must be under 3500 INR and completed by 4 months and it should work both day and night range of the is sensor or motion sensor has to be adjusted based on the area requirement-
+>- The automatic door open and close system must be user friendly the door has to open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside, it should include IR sensor of range 20m and must be under 3500 INR and completed by 4 months and it should work both day and night range of the is sensor or motion sensor has to be adjusted based on the area requirement-
+
+
+# Problem Definition
+ 
+  The automatic door open and close system must be user friendly the door has to open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside ,it should be include IR sensor of range 20m and must be under 3500 INR and completed by 4 months and it should work both day and night without any interruption range of the IR sensor or motion sensor has to adjusted based on the area requirements`
+
+
+
