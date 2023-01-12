@@ -10,7 +10,7 @@
 
  |Sl.No|Questions|Answer|Objective/Function/Constraint|
  |-----|-------|--|--|
- |1.|?|Automatic sensor based self opening and closing door|Objective
+ |1.|Automatic sensor based self opening and closing door|Objective
  |2.|Where do you want to fix it?|Parking lot,home door etc...|Objective
  |3.|How do want it work?|The door has to open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside|Objective
  |4.|what will be the distance of range has too set to open and close door?|range must be of atleast 20m|Constraint
