@@ -1,7 +1,7 @@
 # 1. PROBLEM DEFINITION
 
 ## *Need Statement:*
->Automated sensor based door open close system for home and parking lot which should be user friendly.
+>Automated sensor based door open close system.
 
 ## 1.1 Questions And Answers.
                            
@@ -10,7 +10,7 @@
 
  |Sl.No|Questions|Answer|Objective/Function/Constraint|
  |-----|-------|--|--|
- |1.|Which type of door is required?|Automatic sensor based self opening and closing door|Objective
+ |1.|?|Automatic sensor based self opening and closing door|Objective
  |2.|Where do you want to fix it?|Parking lot,home door etc...|Objective
  |3.|How do want it work?|The door has to open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside|Objective
  |4.|what will be the distance of range has too set to open and close door?|range must be of atleast 20m|Constraint
@@ -32,7 +32,7 @@
 |--|--|--|
 |1.| automated sensor based door | it should be automatic
 |2.| Weight|it should be light weight
-|3.|size| it should be coompact and small
+|3.|size| it should be compact and small
 |4.|Cost|must be with in budget
 |5.|Design| should be good looking and easily understandable
 
@@ -50,9 +50,7 @@ Step 1: Prepare a list of design objectives.
 |3.|automatic and manually operated and has to vary the function according to requirements
 
 
-### Problem Definition Version 1.1:-
-###
->The automatic door open and close system must be user friendly the door has to open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside.
+### Problem Definition Version 1.1:
 
 ## 1.4 Identify Constraints.
 
@@ -64,7 +62,7 @@ Step 1: Prepare a list of design objectives.
 |Sl.No| Constraints|
 |----|----|
 |1.|budget must be around 10000 INR for project and 1000 INR for prototype
-|2.|prototype has to be completed by 4 months
+|2.|
 |3.|range of the sensor must be around 20m
 
  automatically 
@@ -96,7 +94,7 @@ Step 1: Prepare a list of design objectives.
 
 # Problem Definition
  
-  The automatic door open and close system must be user friendly the door has to open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside ,it should be include IR sensor of range 20m and must be under 3500 INR and completed by 4 months and it should work both day and night without any interruption range of the IR sensor or motion sensor has to adjusted based on the area requirements`
+Design a automatic or semi automatic door open and close system must be user friendly the door has to open automatically when a person or a vehicle approach the door at certain distance and has to close when a person or a car gets inside ,it should be include IR sensor of range 20m and must be under 3500 INR and completed by 4 months and it should work both day and night without any interruption range of the IR sensor or motion sensor has to adjusted based on the area requirements`
 
 
 
